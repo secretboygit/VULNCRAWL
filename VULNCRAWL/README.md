@@ -1,4 +1,4 @@
-# 🔵 BLUECRAWL-GUARD
+# 
 
 Passive web vulnerability scanner for defensive security testing.
 
